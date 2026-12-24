@@ -1,0 +1,17 @@
+# Local configuration and generated binaries
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.exe
+*.dll
+*.so
+*.dylib
+/go_backend/agent/agent
+/go_backend/server/server
+/go_backend/bin/
+flutter_frontend/.dart_tool/
+flutter_frontend/build/
+flutter_frontend/**/ephemeral/
+.DS_Store
